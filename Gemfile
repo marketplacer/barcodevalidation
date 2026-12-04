@@ -11,7 +11,7 @@ gem "pry", group: %i[console spec]
 group :rake do
   # Task runner
   gem "benchmark", "~> 0.4"
-  gem "rake", "~> 12"
+  gem "rake", "~> 13"
 
   # Static analysis for Ruby
   gem "standard", "~> 1.50", group: :standard
