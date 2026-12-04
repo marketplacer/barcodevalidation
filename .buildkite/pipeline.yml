@@ -1,19 +1,5 @@
 ---
 steps:
-  - name: ':ruby: 3.1 tests'
-    plugins:
-      - docker-compose#v3.7.0:
-          config: .buildkite/docker/docker-compose.yml
-          run: test
-          args:
-            RUBY_VERSION=3.1
-  - name: ':ruby: 3.2 tests'
-    plugins:
-      - docker-compose#v3.7.0:
-          config: .buildkite/docker/docker-compose.yml
-          run: test
-          args:
-            RUBY_VERSION=3.2
   - name: ':ruby: 3.3 tests'
     plugins:
       - docker-compose#v3.7.0:
